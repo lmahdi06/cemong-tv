@@ -1,10 +1,10 @@
 {
   "tv": {
-    "kode": 7,
-    "versi": "2.4",
-    "berkas": "cemong-tv-2.4.apk",
-    "sha256": "170c1f7a7dbd20d41829260c412ab4d6913ac06b20cfabdd36ee8c9ad48795bf",
-    "catatan": "Ada suara adzan di lima waktu, dan nadanya bisa dipilih di Pengaturan, Waktu salat. Subuh punya nada sendiri. Versi baru sekarang juga lebih cepat ketahuan."
+    "kode": 8,
+    "versi": "2.5",
+    "berkas": "cemong-tv-2.5.apk",
+    "sha256": "fcf14ebec3cffd1a006505308129871b53eb7cf609f9fb37be443e4ab6ebce56",
+    "catatan": "Panel di layar depan bisa dikunci supaya tidak ikut terpencet: Pengaturan, Beranda, Panel bisa dipencet. Bisa semuanya sekaligus atau satu per satu."
   },
   "adb": {
     "kode": 3,
