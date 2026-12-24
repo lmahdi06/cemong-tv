@@ -1,10 +1,10 @@
 {
   "tv": {
-    "kode": 10,
-    "versi": "2.7",
-    "berkas": "cemong-tv-2.7.apk",
-    "sha256": "0d0ea0d90d9de24a3acff510bea401f8cf38cec704bae25076fab0c83835cf12",
-    "catatan": "Ada widget CCTV: sampai empat kamera DVR tampil langsung di layar depan, dan OK menjadikannya satu layar penuh. Tahan OK pada widget, pilih Ganti dengan yang lain, lalu CCTV."
+    "kode": 11,
+    "versi": "2.8",
+    "berkas": "cemong-tv-2.8.apk",
+    "sha256": "078dc509bde65a756beb498d02ef1b560512778a53a9b90ecbf5bedc8604694d",
+    "catatan": "CCTV di layar depan langsung HD dan jedanya dipangkas, gambarnya tidak gepeng lagi, dan jamnya sekarang pakai detik."
   },
   "adb": {
     "kode": 3,
