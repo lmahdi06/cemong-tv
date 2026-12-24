@@ -1,9 +1,9 @@
 {
   "tv": {
-    "kode": 12,
-    "versi": "2.8.1",
-    "berkas": "cemong-tv-2.8.1.apk",
-    "sha256": "13bf3423ac8a28f4cf96aba849219384b70c66b86a1a149a6a4d62e9b380ef63",
+    "kode": 13,
+    "versi": "2.9",
+    "berkas": "cemong-tv-2.9.apk",
+    "sha256": "6c0492a1e22766ab4fc5e6a0373f951fdbcfe3b3157eba23f74957980af80048",
     "catatan": "CCTV sekarang juga tampil berjejer di penjaga layar, di bawah waktu salat. Gambar CCTV yang berhenti sudah diperbaiki."
   },
   "adb": {
