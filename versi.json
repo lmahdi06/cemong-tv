@@ -1,0 +1,16 @@
+{
+  "tv": {
+    "kode": 4,
+    "versi": "2.2",
+    "berkas": "cemong-tv-2.2.apk",
+    "sha256": "28fdc6a3cc1b0ff000a4bb57aac2406b6052c1eca0942875bf7d6b9d36a17ece",
+    "catatan": "Kelima panel di beranda bisa dibuka. Cemong TV juga bisa dijadikan beranda utama langsung dari menu ini."
+  },
+  "adb": {
+    "kode": 1,
+    "versi": "1.0",
+    "berkas": "cemong-adb-1.0.apk",
+    "sha256": "92c7e530b8e4096441c7529bf2f35a96f353664bef9becb5f724f41f6ae02caa",
+    "catatan": "Versi pertama."
+  }
+}
