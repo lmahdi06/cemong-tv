@@ -1,10 +1,10 @@
 {
   "tv": {
-    "kode": 4,
-    "versi": "2.2",
-    "berkas": "cemong-tv-2.2.apk",
-    "sha256": "28fdc6a3cc1b0ff000a4bb57aac2406b6052c1eca0942875bf7d6b9d36a17ece",
-    "catatan": "Kelima panel di beranda bisa dibuka. Cemong TV juga bisa dijadikan beranda utama langsung dari menu ini."
+    "kode": 5,
+    "versi": "2.3",
+    "berkas": "cemong-tv-2.3.apk",
+    "sha256": "4f89d46e47c68f2ad75199bdd9a484d4159f905fd18819bbf7737047157c3b05",
+    "catatan": "Deretan aplikasi lebih kecil, delapan tampak sekaligus, dan kartunya lebih rapi. Ada penjaga layar hujan, dan hujan bisa dibuat selalu tampil di layar depan."
   },
   "adb": {
     "kode": 2,
