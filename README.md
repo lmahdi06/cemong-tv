@@ -4,7 +4,7 @@ Dua aplikasi Android gratis, tanpa iklan, tanpa akun, dan tanpa pelacak.
 
 | Aplikasi | Untuk | Guna |
 | --- | --- | --- |
-| **Cemong TV** | Android TV dan Google TV, Android 8 ke atas | Beranda TV dengan widget yang bisa diganti dan digeser: jadwal salat dan suara adzan, cuaca dan gempa BMKG, sepak bola, kalender, catatan, hitung mundur, keadaan TV, ayat dan doa harian, serta deretan aplikasi |
+| **Cemong TV** | Android TV dan Google TV, Android 8 ke atas | Beranda TV dengan widget yang bisa diganti dan digeser: jadwal salat dan suara adzan, cuaca dan gempa BMKG, sepak bola, kalender, catatan, hitung mundur, CCTV dari DVR di jaringan rumah, keadaan TV, ayat dan doa harian, serta deretan aplikasi |
 | **Cemong ADB** | HP Android 8 ke atas | Bersihkan TV sekali tekan, remote, pasang dan matikan aplikasi TV, shell, kirim file, dan foto layar lewat Debugging USB |
 
 ## Memasang

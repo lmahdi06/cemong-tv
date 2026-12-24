@@ -1,10 +1,10 @@
 {
   "tv": {
-    "kode": 9,
-    "versi": "2.6",
-    "berkas": "cemong-tv-2.6.apk",
-    "sha256": "eb49bf1e0a0d7540fc6dd5544e4a52582913f2c8dea38e59a756d1aa13e4e4bd",
-    "catatan": "Widget di layar depan bisa diatur: tahan OK pada widget untuk mengganti, menggeser, atau melepasnya. Ada enam widget baru: kalender, prakiraan cuaca, jadwal liga, gempa terkini, catatan, dan hitung mundur."
+    "kode": 10,
+    "versi": "2.7",
+    "berkas": "cemong-tv-2.7.apk",
+    "sha256": "0d0ea0d90d9de24a3acff510bea401f8cf38cec704bae25076fab0c83835cf12",
+    "catatan": "Ada widget CCTV: sampai empat kamera DVR tampil langsung di layar depan, dan OK menjadikannya satu layar penuh. Tahan OK pada widget, pilih Ganti dengan yang lain, lalu CCTV."
   },
   "adb": {
     "kode": 3,
