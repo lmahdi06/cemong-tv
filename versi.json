@@ -1,10 +1,10 @@
 {
   "tv": {
-    "kode": 11,
-    "versi": "2.8",
-    "berkas": "cemong-tv-2.8.apk",
-    "sha256": "078dc509bde65a756beb498d02ef1b560512778a53a9b90ecbf5bedc8604694d",
-    "catatan": "CCTV di layar depan langsung HD dan jedanya dipangkas, gambarnya tidak gepeng lagi, dan jamnya sekarang pakai detik."
+    "kode": 12,
+    "versi": "2.8.1",
+    "berkas": "cemong-tv-2.8.1.apk",
+    "sha256": "13bf3423ac8a28f4cf96aba849219384b70c66b86a1a149a6a4d62e9b380ef63",
+    "catatan": "Perbaikan: gambar CCTV tidak berhenti lagi. Kalau DVR atau WiFi tersendat, sekarang ada tulisannya dan disambung ulang sendiri."
   },
   "adb": {
     "kode": 3,
