@@ -4,7 +4,7 @@ Dua aplikasi Android gratis, tanpa iklan, tanpa akun, dan tanpa pelacak.
 
 | Aplikasi | Untuk | Guna |
 | --- | --- | --- |
-| **Cemong TV** | Android TV dan Google TV, Android 8 ke atas | Beranda TV: jadwal salat, cuaca BMKG, sepak bola, keadaan TV, ayat dan doa harian, serta deretan aplikasi |
+| **Cemong TV** | Android TV dan Google TV, Android 8 ke atas | Beranda TV: jadwal salat dan suara adzan, cuaca BMKG, sepak bola, keadaan TV, ayat dan doa harian, serta deretan aplikasi |
 | **Cemong ADB** | HP Android 8 ke atas | Remote, pasang dan matikan aplikasi TV, shell, kirim file, dan foto layar lewat Debugging USB |
 
 ## Memasang

@@ -37,6 +37,7 @@ see launcher/FONT-LICENSE-OFL.txt.
 - Teks Al-Qur'an: [Tanzil](https://tanzil.net) Uthmani, CC BY 3.0. Terjemahan: Kementerian Agama RI.
 - Prakiraan cuaca: BMKG. Cuaca cadangan dan kualitas udara: [Open-Meteo](https://open-meteo.com), CC BY 4.0, dengan data Copernicus.
 - Data liga: ileague.id dan ESPN, disusun oleh SwadayaTV.
+- Suara adzan tidak disertakan di sini. TV mengunduhnya langsung dari sumbernya: [achaudhry/adhan](https://github.com/achaudhry/adhan), [abodehq/Athan-MP3](https://github.com/abodehq/Athan-MP3), dan [PrayTimes.org](https://praytimes.org/docs/adhan). Hak rekamannya milik muazin dan penerbitnya masing-masing.
 - Perkiraan negara di Pantau jaringan: [ip-location-db](https://github.com/sapics/ip-location-db), domain publik (PDDL).
 - Pemblokir iklan: AdGuard DNS.
 - Foto bawaan: Aniket Deole, Sunset by the Pier, Morskie Oko, Canazei Granite Ridges, SpaceX, dan Ashim D'Silva, dari elementary OS Wallpapers (CC0 dan lisensi Unsplash).

@@ -1,10 +1,10 @@
 {
   "tv": {
-    "kode": 6,
-    "versi": "2.3.1",
-    "berkas": "cemong-tv-2.3.1.apk",
-    "sha256": "179d1444ba01828f8f91745d265fc5c90cb6eb434ffd13b052a23203c4ed2add",
-    "catatan": "Deretan aplikasi lebih kecil, delapan tampak sekaligus, dan kartunya lebih rapi. Ada penjaga layar hujan, tulisannya sekarang di tengah, dan hujan bisa dibuat selalu tampil di layar depan."
+    "kode": 7,
+    "versi": "2.4",
+    "berkas": "cemong-tv-2.4.apk",
+    "sha256": "170c1f7a7dbd20d41829260c412ab4d6913ac06b20cfabdd36ee8c9ad48795bf",
+    "catatan": "Ada suara adzan di lima waktu, dan nadanya bisa dipilih di Pengaturan, Waktu salat. Subuh punya nada sendiri. Versi baru sekarang juga lebih cepat ketahuan."
   },
   "adb": {
     "kode": 2,
