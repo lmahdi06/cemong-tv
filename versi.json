@@ -1,10 +1,10 @@
 {
   "tv": {
-    "kode": 5,
-    "versi": "2.3",
-    "berkas": "cemong-tv-2.3.apk",
-    "sha256": "4f89d46e47c68f2ad75199bdd9a484d4159f905fd18819bbf7737047157c3b05",
-    "catatan": "Deretan aplikasi lebih kecil, delapan tampak sekaligus, dan kartunya lebih rapi. Ada penjaga layar hujan, dan hujan bisa dibuat selalu tampil di layar depan."
+    "kode": 6,
+    "versi": "2.3.1",
+    "berkas": "cemong-tv-2.3.1.apk",
+    "sha256": "179d1444ba01828f8f91745d265fc5c90cb6eb434ffd13b052a23203c4ed2add",
+    "catatan": "Deretan aplikasi lebih kecil, delapan tampak sekaligus, dan kartunya lebih rapi. Ada penjaga layar hujan, tulisannya sekarang di tengah, dan hujan bisa dibuat selalu tampil di layar depan."
   },
   "adb": {
     "kode": 2,
