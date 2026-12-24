@@ -7,10 +7,10 @@
     "catatan": "Ada suara adzan di lima waktu, dan nadanya bisa dipilih di Pengaturan, Waktu salat. Subuh punya nada sendiri. Versi baru sekarang juga lebih cepat ketahuan."
   },
   "adb": {
-    "kode": 2,
-    "versi": "1.1",
-    "berkas": "cemong-adb-1.1.apk",
-    "sha256": "42a102e2787c03032790912fc279ae3c28bd8a956837977dd00fe5c55710bec8",
-    "catatan": "Ganti beranda sekarang benar-benar mengganti, dan hasilnya dicek dulu di TV. Versi berikutnya terpasang sendiri."
+    "kode": 3,
+    "versi": "1.2",
+    "berkas": "cemong-adb-1.2.apk",
+    "sha256": "bea68bbdf98f44126d86b75a46898e6f706c018c162c6c685efed36afc353bb6",
+    "catatan": "Ada menu Bersihkan TV: sekali tekan untuk mematikan bawaan yang tidak perlu, menutup aplikasi di belakang, dan membuang cache. Semuanya bisa dikembalikan."
   }
 }

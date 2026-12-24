@@ -47,6 +47,8 @@ see launcher/FONT-LICENSE-OFL.txt.
 
 Dibuat dari nol. Protokol ADB-nya mengikuti dokumentasi Android Open Source Project.
 
+Daftar aplikasi bawaan yang aman dimatikan di menu Bersihkan TV disusun dari daftar TV di proyek [Clean Your TV](https://github.com/Gathin23/cleanyourtv), lisensi MIT dengan bunyi yang sama seperti di atas, hak cipta (c) 2026 Gathin.
+
 ## Dipakai keduanya
 
 - Ikon: [Material Icons](https://github.com/google/material-design-icons), Google, Apache License 2.0.
