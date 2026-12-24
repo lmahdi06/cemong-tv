@@ -13,7 +13,7 @@ Dua aplikasi Android gratis, tanpa iklan, tanpa akun, dan tanpa pelacak.
 2. Nyalakan **Debugging USB** di TV, lalu sambungkan Cemong ADB ke alamat IP TV.
 3. Di tab **Aplikasi**, tekan **Pasang APK dari HP**, lalu pilih `cemong-tv-….apk`.
 
-Sesudah itu Cemong TV memperbarui dirinya sendiri dari repo ini.
+Sesudah itu keduanya memperbarui dirinya sendiri dari repo ini.
 
 ## Isi repo
 

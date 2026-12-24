@@ -7,10 +7,10 @@
     "catatan": "Kelima panel di beranda bisa dibuka. Cemong TV juga bisa dijadikan beranda utama langsung dari menu ini."
   },
   "adb": {
-    "kode": 1,
-    "versi": "1.0",
-    "berkas": "cemong-adb-1.0.apk",
-    "sha256": "92c7e530b8e4096441c7529bf2f35a96f353664bef9becb5f724f41f6ae02caa",
-    "catatan": "Versi pertama."
+    "kode": 2,
+    "versi": "1.1",
+    "berkas": "cemong-adb-1.1.apk",
+    "sha256": "42a102e2787c03032790912fc279ae3c28bd8a956837977dd00fe5c55710bec8",
+    "catatan": "Ganti beranda sekarang benar-benar mengganti, dan hasilnya dicek dulu di TV. Versi berikutnya terpasang sendiri."
   }
 }
