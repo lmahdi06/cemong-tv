@@ -35,7 +35,8 @@ see launcher/FONT-LICENSE-OFL.txt.
 ```
 
 - Teks Al-Qur'an: [Tanzil](https://tanzil.net) Uthmani, CC BY 3.0. Terjemahan: Kementerian Agama RI.
-- Prakiraan cuaca: BMKG. Cuaca cadangan dan kualitas udara: [Open-Meteo](https://open-meteo.com), CC BY 4.0, dengan data Copernicus.
+- Hari libur nasional dan cuti bersama 2027: [SKB 3 Menteri](https://setneg.go.id/baca/index/inilah_skb_3_menteri_libur_nasional_dan_cuti_bersama_2027).
+- Prakiraan cuaca dan gempa: BMKG. Cuaca cadangan dan kualitas udara: [Open-Meteo](https://open-meteo.com), CC BY 4.0, dengan data Copernicus.
 - Data liga: ileague.id dan ESPN, disusun oleh SwadayaTV.
 - Suara adzan tidak disertakan di sini. TV mengunduhnya langsung dari sumbernya: [achaudhry/adhan](https://github.com/achaudhry/adhan), [abodehq/Athan-MP3](https://github.com/abodehq/Athan-MP3), dan [PrayTimes.org](https://praytimes.org/docs/adhan). Hak rekamannya milik muazin dan penerbitnya masing-masing.
 - Perkiraan negara di Pantau jaringan: [ip-location-db](https://github.com/sapics/ip-location-db), domain publik (PDDL).

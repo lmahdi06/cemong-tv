@@ -1,10 +1,10 @@
 {
   "tv": {
-    "kode": 8,
-    "versi": "2.5",
-    "berkas": "cemong-tv-2.5.apk",
-    "sha256": "fcf14ebec3cffd1a006505308129871b53eb7cf609f9fb37be443e4ab6ebce56",
-    "catatan": "Panel di layar depan bisa dikunci supaya tidak ikut terpencet: Pengaturan, Beranda, Panel bisa dipencet. Bisa semuanya sekaligus atau satu per satu."
+    "kode": 9,
+    "versi": "2.6",
+    "berkas": "cemong-tv-2.6.apk",
+    "sha256": "eb49bf1e0a0d7540fc6dd5544e4a52582913f2c8dea38e59a756d1aa13e4e4bd",
+    "catatan": "Widget di layar depan bisa diatur: tahan OK pada widget untuk mengganti, menggeser, atau melepasnya. Ada enam widget baru: kalender, prakiraan cuaca, jadwal liga, gempa terkini, catatan, dan hitung mundur."
   },
   "adb": {
     "kode": 3,
