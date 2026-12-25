@@ -1,10 +1,10 @@
 {
   "tv": {
-    "kode": 13,
-    "versi": "2.9",
-    "berkas": "cemong-tv-2.9.apk",
-    "sha256": "6c0492a1e22766ab4fc5e6a0373f951fdbcfe3b3157eba23f74957980af80048",
-    "catatan": "CCTV sekarang juga tampil berjejer di penjaga layar, di bawah waktu salat. Gambar CCTV yang berhenti sudah diperbaiki."
+    "kode": 14,
+    "versi": "3.0",
+    "berkas": "cemong-tv-3.0.apk",
+    "sha256": "c36e311756edae01e835bb9db8cff717f8b83e15bcd5371f56e9703d61042cd1",
+    "catatan": "Ada intro saat TV dinyalakan: logo TRS dari api boiler, atau Cemong TV. Pilih di Pengaturan, bagian Beranda."
   },
   "adb": {
     "kode": 3,
