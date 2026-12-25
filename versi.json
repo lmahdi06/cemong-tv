@@ -1,10 +1,10 @@
 {
   "tv": {
-    "kode": 14,
-    "versi": "3.0",
-    "berkas": "cemong-tv-3.0.apk",
-    "sha256": "c36e311756edae01e835bb9db8cff717f8b83e15bcd5371f56e9703d61042cd1",
-    "catatan": "Ada intro saat TV dinyalakan: logo TRS dari api boiler, atau Cemong TV. Pilih di Pengaturan, bagian Beranda."
+    "kode": 15,
+    "versi": "3.1",
+    "berkas": "cemong-tv-3.1.apk",
+    "sha256": "99723dd6ed472813131b36bdfd0531d87bfe0f434f054d85f502eb1634a5c402",
+    "catatan": "Tombol Netflix, YouTube, Vidio, dan Prime Video di remote bisa dipakai lagi. Atur sekali di Pengaturan, bagian Pemetaan tombol."
   },
   "adb": {
     "kode": 3,
