@@ -1,10 +1,10 @@
 {
   "tv": {
-    "kode": 16,
-    "versi": "3.2",
-    "berkas": "cemong-tv-3.2.apk",
-    "sha256": "1add4ba0f94e4550dc0553d4f07bd4ac42f1d5413f4e60d85b809acacbd8e6d7",
-    "catatan": "Foto latar bisa pakai foto sendiri: buka Pengaturan, Beranda, Foto latar, Pakai foto sendiri, lalu scan barcodenya pakai HP."
+    "kode": 17,
+    "versi": "3.3",
+    "berkas": "cemong-tv-3.3.apk",
+    "sha256": "30cdef49bb239ff7b3c438ef1ef15b7af7aa2a52042a39120310cb802df6c576",
+    "catatan": "Foto latar bisa diambil dari penyimpanan TV atau flashdisk: Pengaturan, Beranda, Foto latar, Ambil dari penyimpanan TV."
   },
   "adb": {
     "kode": 3,
