@@ -1,10 +1,10 @@
 {
   "tv": {
-    "kode": 15,
-    "versi": "3.1",
-    "berkas": "cemong-tv-3.1.apk",
-    "sha256": "99723dd6ed472813131b36bdfd0531d87bfe0f434f054d85f502eb1634a5c402",
-    "catatan": "Tombol Netflix, YouTube, Vidio, dan Prime Video di remote bisa dipakai lagi. Atur sekali di Pengaturan, bagian Pemetaan tombol."
+    "kode": 16,
+    "versi": "3.2",
+    "berkas": "cemong-tv-3.2.apk",
+    "sha256": "1add4ba0f94e4550dc0553d4f07bd4ac42f1d5413f4e60d85b809acacbd8e6d7",
+    "catatan": "Foto latar bisa pakai foto sendiri: buka Pengaturan, Beranda, Foto latar, Pakai foto sendiri, lalu scan barcodenya pakai HP."
   },
   "adb": {
     "kode": 3,
